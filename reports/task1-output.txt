@@ -1,0 +1,5 @@
+Student found:Student ID: 464, Name: Elizabeth, Department: Electrical Engineering, GPA: 2.4, CompletedCredits: 45
+Student ID: 72, Name: Sophie, Department: Mechanical Engineering, GPA: 3.9, CompletedCredits: 90
+Student ID: 464, Name: Elizabeth, Department: Electrical Engineering, GPA: 2.4, CompletedCredits: 45
+Student ID: 712, Name: Charlie, Department: Computer Science, GPA: 1.6, CompletedCredits: 15
+Student ID: 101, Name: Alex, Department: Software Engineering, GPA: 2.7, CompletedCredits: 30

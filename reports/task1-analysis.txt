@@ -1,0 +1,7 @@
+EKLEME: "addStudent" yeni öğrenciyi "head" konumuna koyuyor. Listeyi dolaşmadığı için. Yani O(1) oluyor. Bu yüzden liste ekleme sırasının tersiydi.
+
+SİLME: "removeStudent" aranan ID'yi bulana kadar düğümleri kontorl ediyor. İlk öğrenci hemen silinebilir konumda oluyor; en sondaki öğrenci içinse tüm listeyi dolaşabilir. En kötü durumda O(n) olur.
+
+ARAMA: "findStudent" baştan başlayıp ID'leri karşılaştırıyor. Son öğrenci aranırsa veya ID yoksa tüm listeye bakıyor. En kötü durumda O(n) olur.
+
+NEDEN LİNKED LİST? : Kayıtlar sık eklenip silinirse bağlantıları değiştirmek kullanışlı olur. Ancak belirli bir öğrenciyi ID'le bulmak için sırayla arama gerekir; bu da dejavantajlı olur. (Brand'ın silinmesi) 

@@ -12,20 +12,20 @@ public class StudentList {
         }
        
     }
-    public void addStudent(Student student) {
+    public void addStudent(Student student) {  // Bu kod sayesinde yeni öğrenci listenin başına eklenir.
         Node newNode = new Node(student);
         newNode.next = head;
         head = newNode;
 
     }
     
-    public void removeStudent(int id) {
+    public void removeStudent(int id) {  // Listeden öğrenciyi çıkarır.
         if (head == null) {
             return;
 
         }
 
-        if (head.student.getstudentId() == id) {
+        if (head.student.getstudentId() == id) { // Listeden öğrenciyi çağırıyor.
             head = head.next;
             return;
 
@@ -45,7 +45,7 @@ public class StudentList {
         }
     }
 
-    public Student findStudent(int id) {
+    public Student findStudent(int id) {  // ID'ye göre öğrenciyi arar.
         Node current = head;
 
         while (current != null) {
@@ -62,7 +62,7 @@ public class StudentList {
 
     }
 
-    public void printList() {
+    public void printList() {  // Listedeki öğrencilerin bilgileri çıktı edilir.
         Node current = head;
 
         while (current != null) {

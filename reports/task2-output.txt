@@ -1,0 +1,9 @@
+Processed:studentId:72, courseCode:CENG201, requestTime: 1001
+Processed:studentId:464, courseCode:CENG201, requestTime: 1002
+Processed:studentId:712, courseCode:CENG201, requestTime: 1003
+studentId:72, courseCode:MATH101, requestTime: 1004
+studentId:464, courseCode:SENG211, requestTime: 1005
+studentId:101, courseCode:CENG201, requestTime: 1006
+studentId:712, courseCode:MATH101, requestTime: 1007
+studentId:464, courseCode:SENG211, requestTime: 1008
+Size of registration queue: 5

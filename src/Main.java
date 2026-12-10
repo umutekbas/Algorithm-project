@@ -30,6 +30,49 @@ public class Main {
         }
 
         studentList.printList();
+
+        RegistrationQueue registration_queue = new RegistrationQueue();
+
+        RegistrationRequest request_1 = new RegistrationRequest(72, "CENG201",1001L);
+        registration_queue.enqueue(request_1);
+
+        
+        RegistrationRequest request_2 = new RegistrationRequest(464, "CENG201", 1002L);
+        registration_queue.enqueue(request_2);
+
+
+        RegistrationRequest request_3 = new RegistrationRequest(712, "CENG201", 1003L);
+        registration_queue.enqueue(request_3);
+
+
+        RegistrationRequest request_4 = new RegistrationRequest(72, "MATH101",1004L);
+        registration_queue.enqueue(request_4);
+
+
+        RegistrationRequest request_5 = new RegistrationRequest(464, "SENG211",1005L);
+        registration_queue.enqueue(request_5);
+
+
+        RegistrationRequest request_6 = new RegistrationRequest(101, "CENG201",1006L);
+        registration_queue.enqueue(request_6);
+
+
+        RegistrationRequest request_7 = new RegistrationRequest(712, "MATH101",1007L);
+        registration_queue.enqueue(request_7);  
+
+
+        RegistrationRequest request_8 = new RegistrationRequest(464, "SENG211",1008L);
+        registration_queue.enqueue(request_8);
+
+        
+        System.out.println("Processed:" + registration_queue.dequeue());
+        System.out.println("Processed:" + registration_queue.dequeue());
+        System.out.println("Processed:" + registration_queue.dequeue());
+        
+
+        registration_queue.printQueue();
+
+        System.out.println("Size of registration queue: " + registration_queue.size());
     }
 
 }
