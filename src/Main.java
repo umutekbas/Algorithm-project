@@ -73,6 +73,32 @@ public class Main {
         registration_queue.printQueue();
 
         System.out.println("Size of registration queue: " + registration_queue.size());
+
+
+        DropStack drop_stack = new DropStack();
+        DropRecord drop_record_1 = new DropRecord(101, "CENG201", 2001L);
+        drop_stack.push(drop_record_1);
+
+        DropRecord drop_record_2 = new DropRecord(464, "SENG211", 2002L);
+        drop_stack.push(drop_record_2);
+
+        DropRecord drop_record_3 = new DropRecord(712, "MATH101", 2003L);
+        drop_stack.push(drop_record_3);
+
+        DropRecord drop_record_4 = new DropRecord(72, "CENG201", 2004L);
+        drop_stack.push(drop_record_4);
+
+        DropRecord drop_record_5 = new DropRecord(464, "SENG211", 2005L);
+        drop_stack.push(drop_record_5);
+
+
+        System.out.println("Top of drop stack: " + drop_stack.peek());
+
+        System.out.println("Dropped:" + drop_stack.pop());
+        System.out.println("Dropped:" + drop_stack.pop());
+
+        drop_stack.printStack();
     }
+
 
 }
