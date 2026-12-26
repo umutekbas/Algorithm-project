@@ -120,8 +120,8 @@ public class Main {
         universitySystem.addStudent(student5);
 
         Student student6 = new Student(904, "Alaz", "Software Engineering", 1.1, 10);
-        Student student7 = new Student(847, "Mert", "Matemathics", 5.0, 100);
-        Student student8 = new Student(505, "Ceren", "Electrical Engineering", 4.0, 80);
+        Student student7 = new Student(847, "Mert", "Matemathics", 4.0, 100);
+        Student student8 = new Student(505, "Ceren", "Electrical Engineering", 3.9, 90);
         Student student9 = new Student(316, "Melis", "Mechanical Engineering", 2.2, 50);
         Student student10 = new Student(418, "Büşra", "Software Engineering", 3.8, 70);
 
