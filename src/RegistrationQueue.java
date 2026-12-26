@@ -3,7 +3,7 @@ public class RegistrationQueue {
     private Node rear;
     private int count;
 
-    private static class Node {
+    private static class Node {  // Her düğüm(Node) için bir kayıt talebi ve bir sonraki düğümün talebinii tuttar.
         private RegistrationRequest request;
         private Node next;
 
@@ -12,7 +12,7 @@ public class RegistrationQueue {
         }
     }
 
-    public void enqueue(RegistrationRequest request) {
+    public void enqueue(RegistrationRequest request) {  // Yeni eklenen bir talebi sıranın sonuna ekler ve sıra boş ise düğümlerin sırasını ayarlar (ilk ve son).
         Node newNode = new Node(request);
 
         if (front == null) {
@@ -27,7 +27,7 @@ public class RegistrationQueue {
         count++;
     }
 
-    public RegistrationRequest dequeue() {
+    public RegistrationRequest dequeue() {  // Sıranıın başındaki talebi yazdırıp döndürür ve eğer sıra boşsa null döndürür.
         if (front == null) {
             return null;
         }
@@ -41,7 +41,7 @@ public class RegistrationQueue {
 
     }
 
-    public void printQueue() {
+    public void printQueue() {  // İlk talepten başlayarak ekrana yazdırır.
         Node curr = front;
         while (curr != null) {
             System.out.println(curr.request);
@@ -49,7 +49,7 @@ public class RegistrationQueue {
         }
     }
 
-    public int size() {
+    public int size() {  // Sırada bekleyen talep sayısını döndürür.
         return count;
     }
 }

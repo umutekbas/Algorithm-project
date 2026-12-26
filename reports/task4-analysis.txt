@@ -1,0 +1,19 @@
+--> 4. Görevde "UniversitySystem" sınıfına 3 veri yapısı ekledim. "Main" dosyasında 10 öğrenci oluşturdum ve bunları sisteme ekledim. 
+Ayrıca 5 kayıt isteği ve 2 ders bırakma isteği oluşturdum. "processRegistrationRequest" metodunu 4 kez çağırdığımda ilk 4 istek, 
+kuyruğa eklenme sırasına göre kuyruktan çıkarıldı. processRegistrationRequest her çağrıldığında, istekteki kimlik numarasına sahip 
+öğrenciyi buldu ve öğrencinin adını görüntüledi. Şu anda kod, öğrencinin kayıt olduğu dersle ilgili herhangi bir bilgiyi kaydetmiyor. 
+processRegistrationRequest metodunun 4. çağrısından sonra kuyrukta 1 istek kaldı. Bu noktada öğrencileri, kalan kayıt isteğini ve ders 
+bırakma isteklerini görüntülemek için "printSystemState" metodunu çağırdım. Ders bırakma istekleri yığının en üstüne eklendiğinden, 
+en son ders bırakma isteği yığının en üstünde olacaktı. Çıktıdan, 3 veri yapısının sistemde farklı amaçlara hizmet ettiği görünüyordu. 
+Öğrenciler listeye eklenirken listenin başına eklendikleri için eklenme sıraları, yazdırılma sıralarının tersidir. 
+Liste sıralandıktan sonra öğrencilerin yazdırılma sırası değişir, ancak bu durum isteklerin kuyruktaki sırasını etkilemez.
+
+--> GPA'ya göre sıralamak için hangi sıralamayı kullandım ve maliyeti nedir?
+
+GPA'ya göre sıralama yapmak için "kabarcık sıralamasını"(Bubble Sort) kullandım. "gpa_sort metodu", "StudentList" içindeki bağlı liste boyunca ilerler. 
+Birbirine bitişik öğrencilerin GPA'ları karşılaştırılır ve ilki daha düşük bir GPA'ya sahipse iki Student nesnesi yer değiştirilir. 
+Düğümlerdeki bağlantılar değiştirilmediğinden listenin yapısı değiştirilmez. Her geçişte, GPA'sı daha yüksek olan öğrenciler listenin 
+başına taşınır ve liste bu sırayla yazdırılır. Sıralamayı StudentList içinde yaptım, çünkü head ve Node bu sınıfın üyeleridir. 
+UniversitySystem yalnızca sıralamayı gerçekleştirmek için metodu çağırır ve sonucu yazdırır. 10 öğrenciyle "kabarcık sıralamasının"
+yaptığı karşılaştırmaları görmek kolaydır. Dış döngü n kez çalıştığından ve her yinelemede iç döngü listede ilerlediğinden, 
+zaman karmaşıklığı O(n^{2}) oluyordu. Kullanılan ek alan, yer değiştirme işleminde kullanılan "Student"ı tutmak için O(1) olur.. 

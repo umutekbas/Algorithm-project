@@ -1,7 +1,7 @@
 public class DropStack {
     private Node top;
 
-    private static class Node {
+    private static class Node {  // Her düğüm bir tane ders bırakma kaydını turar.
         private DropRecord record;
         private Node next;
 
@@ -10,12 +10,12 @@ public class DropStack {
         }
 
     }
-    public void push(DropRecord record) {
+    public void push(DropRecord record) {  // Yenii kaydı Stack'in üstüne ekler.
         Node newNode = new Node(record);
         newNode.next = top;
         top = newNode;
     }
-    public DropRecord pop() {
+    public DropRecord pop() {  // en üsteki kaydı çıkarıp döndürür.
         if ( top == null) {
             return null;
         } else {
@@ -24,14 +24,14 @@ public class DropStack {
             return record;
         }
     }
-    public DropRecord peek() {
+    public DropRecord peek() { // En üstteki kaydı gösterir.
         if ( top == null) {
             return null;
         } else {
             return top.record;
         }
     }
-    public void printStack() {
+    public void printStack() {  // Kayıtları en yeniden eskiye doğru ekrana yazdırır.
         Node curr = top;
         while (curr != null) {
             System.out.println(curr.record);

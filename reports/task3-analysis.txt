@@ -1,0 +1,19 @@
+** Stack, ders bırkama ve geri alma kayıtları için neden uygundur?
+
+--> Ders bırakma kayıtlarında en son yaplıan işleme önce ulaşmak istiyebiliriz. 
+ Bu yüzden de "Stack" kullanmak uygun olur, çünkü: Stack "lifo" ile çalışır,
+ bu da demektir ki son eklenen kayıt ilk çıkar. yazdığım "DropStack" sınıfında 
+ "push" yeni kaydı listenin başına ekler ve onu "top" yapar. "Peek" ise bu kaydı
+ Stack'den çıkarmadan gösterir. "Pop" ise kaydı çıkarıp döndürür. Testimde 2001 ve
+ 2005 dahil olmak üzere beş kayıt oluşturdum. "Peek" son eklenen 2005 kaydını gösterdi
+ ve iki kez "pop" çağırdığımda önce 2005, sonra 2004 çıktı ve diğer üç kayıt yerinde kaldı.
+ Bu şekilde işlemlerin ters sırayla ooluşturulduğunu gördüm.
+
+
+** Stack yerine Queue kullanılsıydı ne olurdu?
+
+--> "Queue" kullansaydım "FIFO" kuralına göre ilk eklenen kaydı ilk olarak çıkarması
+gerekirdi ve aynı beş kaydı "queue" da tutsaydım eğer ilk başta 2001 kaydı çıkardı,
+ve bu yüüzden de son işlem olan 2005'e ulaşamazdım. Buda son olarak yapılan ders
+bırakma işlemine uymazdı. Bu sebeplerden dolayı "Queue" yerine "Stack" kullanmak
+daha mantıklı ve doğru olur.

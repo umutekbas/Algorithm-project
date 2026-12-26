@@ -70,4 +70,21 @@ public class StudentList {
             current = current.next;
         }
     }
+
+    public void Gpa_sort() {  // bu kod sayesinde "UniversitySystem" kod satırındaki kodla eşleşicek ve öğrencilerin GPA'lerini alabilicek bu şekilde, ayrıca "StudentList" dosyasında yazmamın sebebi ise sıralanıcak öğrenciler ve onları birbirine bağlayan "Node"lar bu dosyada bulunuyor.
+        Node pass = head;
+        while(pass != null){ // lsiteyi burada baştan başlıyarak sona doğru dolaşıyor.
+            Node current = head;
+            while (current.next != null){  // bu kısımda da "curret" ile "curent.nest" öğrencilireli karşılaştırılcak.
+                if (current.student.getgpa() < current.next.student.getgpa()) {
+                    Student temp = current.student;
+                    current.student = current.next.student;
+                    current.next.student = temp;
+                }
+                current = current.next;            
+        }
+        pass = pass.next;
+
+    }
+}
 }

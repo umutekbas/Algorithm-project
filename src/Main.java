@@ -30,7 +30,10 @@ public class Main {
         }
 
         studentList.printList();
+        
 
+        // task-2 kısmı 
+        // -->
         RegistrationQueue registration_queue = new RegistrationQueue();
 
         RegistrationRequest request_1 = new RegistrationRequest(72, "CENG201",1001L);
@@ -70,6 +73,8 @@ public class Main {
         System.out.println("Processed:" + registration_queue.dequeue());
         
 
+        // task-3 ksımı
+        // -->
         registration_queue.printQueue();
 
         System.out.println("Size of registration queue: " + registration_queue.size());
@@ -98,7 +103,56 @@ public class Main {
         System.out.println("Dropped:" + drop_stack.pop());
 
         drop_stack.printStack();
-    }
 
+
+        // task-4 kısmı
+        // -->
+        UniversitySystem universitySystem = new UniversitySystem();
+        universitySystem.addStudent(student);
+        universitySystem.addStudent(student2);
+        universitySystem.addStudent(student3);
+        universitySystem.addStudent(student4);
+        universitySystem.addStudent(student5);
+
+        Student student6 = new Student(904, "Alaz", "Software Engineering", 1.1, 10);
+        Student student7 = new Student(847, "Mert", "Matemathics", 5.0, 100);
+        Student student8 = new Student(505, "Ceren", "Electrical Engineering", 4.0, 80);
+        Student student9 = new Student(316, "Melis", "Mechanical Engineering", 2.2, 50);
+        Student student10 = new Student(418, "Büşra", "Software Engineering", 3.8, 70);
+
+        universitySystem.addStudent(student6);
+        universitySystem.addStudent(student7);
+        universitySystem.addStudent(student8);
+        universitySystem.addStudent(student9);
+        universitySystem.addStudent(student10);
+
+        universitySystem.addRegistrationRequest(
+            new RegistrationRequest(904, "CENG201", 3001L));
+
+        universitySystem.addRegistrationRequest(
+            new RegistrationRequest(847, "MATH101", 3002L));
+
+        universitySystem.addRegistrationRequest(
+            new RegistrationRequest(505, "SENG211", 3003L));
+
+        universitySystem.addRegistrationRequest(
+            new RegistrationRequest(316, "CENG201", 3004L));
+
+        universitySystem.addRegistrationRequest(
+            new RegistrationRequest(418, "MATH101", 3005L));
+
+
+        universitySystem.addDropRecord(new DropRecord(101, "CENG201", 4001L));
+
+        universitySystem.addDropRecord(new DropRecord(464, "SENG211", 4002L));
+
+        universitySystem.processRegistrationRequest();
+        universitySystem.processRegistrationRequest();
+        universitySystem.processRegistrationRequest();
+        universitySystem.processRegistrationRequest();
+
+        universitySystem.printSystemState();
+        universitySystem.Gpa_sort();
+    }
 
 }

@@ -1,0 +1,31 @@
+Registraıton request procesed for student: Alaz
+Registraıton request procesed for student: Mert
+Registraıton request procesed for student: Ceren
+Registraıton request procesed for student: Melis
+Student:
+Student ID: 418, Name: Büşra, Department: Software Engineering, GPA: 3.8, CompletedCredits: 70
+Student ID: 316, Name: Melis, Department: Mechanical Engineering, GPA: 2.2, CompletedCredits: 50
+Student ID: 505, Name: Ceren, Department: Electrical Engineering, GPA: 4.0, CompletedCredits: 80
+Student ID: 847, Name: Mert, Department: Matemathics, GPA: 5.0, CompletedCredits: 100
+Student ID: 904, Name: Alaz, Department: Software Engineering, GPA: 1.1, CompletedCredits: 10
+Student ID: 72, Name: Sophie, Department: Mechanical Engineering, GPA: 3.9, CompletedCredits: 90
+Student ID: 464, Name: Elizabeth, Department: Electrical Engineering, GPA: 2.4, CompletedCredits: 45
+Student ID: 712, Name: Charlie, Department: Computer Science, GPA: 1.6, CompletedCredits: 15
+Student ID: 146, Name: Brad, Department: Software Engineering, GPA: 3.5, CompletedCredits: 60
+Student ID: 101, Name: Alex, Department: Software Engineering, GPA: 2.7, CompletedCredits: 30
+wiating requests:
+studentId:418, courseCode:MATH101, requestTime: 3005
+Drp recordss
+studentId:464, courseCode:SENG211, dropTime: 4002
+studentId:101, courseCode:CENG201, dropTime: 4001
+ student sorted by GPA
+Student ID: 847, Name: Mert, Department: Matemathics, GPA: 5.0, CompletedCredits: 100
+Student ID: 505, Name: Ceren, Department: Electrical Engineering, GPA: 4.0, CompletedCredits: 80
+Student ID: 72, Name: Sophie, Department: Mechanical Engineering, GPA: 3.9, CompletedCredits: 90
+Student ID: 418, Name: Büşra, Department: Software Engineering, GPA: 3.8, CompletedCredits: 70
+Student ID: 146, Name: Brad, Department: Software Engineering, GPA: 3.5, CompletedCredits: 60
+Student ID: 101, Name: Alex, Department: Software Engineering, GPA: 2.7, CompletedCredits: 30
+Student ID: 464, Name: Elizabeth, Department: Electrical Engineering, GPA: 2.4, CompletedCredits: 45
+Student ID: 316, Name: Melis, Department: Mechanical Engineering, GPA: 2.2, CompletedCredits: 50
+Student ID: 712, Name: Charlie, Department: Computer Science, GPA: 1.6, CompletedCredits: 15
+Student ID: 904, Name: Alaz, Department: Software Engineering, GPA: 1.1, CompletedCredits: 10
