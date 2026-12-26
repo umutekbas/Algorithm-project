@@ -1,28 +1,28 @@
-public class UniversitySystem {
+public class UniversitySystem {  // öğrenci listesini, kayıt sırasını ve ders bırakma yığınını bir arya getirir.
     private StudentList studentList;
     private DropStack dropStack;
     private RegistrationQueue registrationQueue;
 
-    public UniversitySystem() {
+    public UniversitySystem() {  // sistemin kullanıcağı üç veri yapısını oluşturur.
         studentList = new StudentList();
         dropStack = new DropStack();
         registrationQueue = new RegistrationQueue();
     }
 
-    public void addStudent(Student student){
+    public void addStudent(Student student){  // öğrenciyi bağlı listeye ekler.
         studentList.addStudent(student);
 
     }
 
-    public void addRegistrationRequest(RegistrationRequest request) {
+    public void addRegistrationRequest(RegistrationRequest request) {  // kayıt talebiini sıranın sonuda ekler
         registrationQueue.enqueue(request);
     }
 
-    public void addDropRecord(DropRecord record) {
+    public void addDropRecord(DropRecord record) {  // Ders bırakma kaydını yığının başına ekler.
         dropStack.push(record);
     }
 
-    public void processRegistrationRequest() {
+    public void processRegistrationRequest() {  // ilk labebi sıradan çıkarır ve öğrenciyi ID ile arayop sonucu yazdırır.
          RegistrationRequest request = registrationQueue.dequeue();
 
          if (request == null) {
@@ -39,7 +39,7 @@ public class UniversitySystem {
          
     }
 
-    public void printSystemState() {
+    public void printSystemState() {  // Öğrencileri, bekleme taleplerini ve bırakma kayıtlaarını ekrana yazdırır.
         System.out.println("Student:");
         studentList.printList();
 
@@ -51,7 +51,7 @@ public class UniversitySystem {
 
     }
 
-    public void Gpa_sort() {
+    public void Gpa_sort() {  // öğrenci listesini GPA'ya göre sıraya sokar ve sonucu yaazdırır.
         studentList.Gpa_sort();
         System.out.println(" student sorted by GPA");
         studentList.printList();

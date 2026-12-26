@@ -1,6 +1,7 @@
 public class Main {
     public static void main(String[] args) {
-        StudentList studentList = new StudentList();
+        StudentList studentList = new StudentList();  // Task-1: Beş öğrenciyi ekleyip silme, arama ve listeleme işlemlerini test ediyor.
+
         Student student = new Student(101, "Alex", "Software Engineering", 2.7, 30);
         studentList.addStudent(student);
         
@@ -34,7 +35,7 @@ public class Main {
 
         // task-2 kısmı 
         // -->
-        RegistrationQueue registration_queue = new RegistrationQueue();
+        RegistrationQueue registration_queue = new RegistrationQueue();  // Task-2: Sekiz talep ekleyip ilk üçünü çıkararak FIFO sırasını kontrol ediyor.
 
         RegistrationRequest request_1 = new RegistrationRequest(72, "CENG201",1001L);
         registration_queue.enqueue(request_1);
@@ -71,16 +72,19 @@ public class Main {
         System.out.println("Processed:" + registration_queue.dequeue());
         System.out.println("Processed:" + registration_queue.dequeue());
         System.out.println("Processed:" + registration_queue.dequeue());
-        
+        // Kuyrukta kalan beş talebi ve kuyruk boyutunu yazdırıyor.(dequeue kısmından bahsdediyorum burda)
 
-        // task-3 ksımı
-        // -->
+        
         registration_queue.printQueue();
 
         System.out.println("Size of registration queue: " + registration_queue.size());
 
 
-        DropStack drop_stack = new DropStack();
+        // task-3 ksımı
+        // -->
+
+        DropStack drop_stack = new DropStack();  // Beş bırakma kaydı ekleyip "peek" ve "pop" işlemleriyle "LIFO" sırasını test ediyor.
+
         DropRecord drop_record_1 = new DropRecord(101, "CENG201", 2001L);
         drop_stack.push(drop_record_1);
 
@@ -97,9 +101,9 @@ public class Main {
         drop_stack.push(drop_record_5);
 
 
-        System.out.println("Top of drop stack: " + drop_stack.peek());
+        System.out.println("Top of drop stack: " + drop_stack.peek());  // drop_stack'e bakıyor.
 
-        System.out.println("Dropped:" + drop_stack.pop());
+        System.out.println("Dropped:" + drop_stack.pop());  // drop_stack'dan çıkarıyor.
         System.out.println("Dropped:" + drop_stack.pop());
 
         drop_stack.printStack();
@@ -107,7 +111,8 @@ public class Main {
 
         // task-4 kısmı
         // -->
-        UniversitySystem universitySystem = new UniversitySystem();
+        UniversitySystem universitySystem = new UniversitySystem();  // Üç veri yapısını aynı sistemde kullanarak son testleri yapıyor.
+
         universitySystem.addStudent(student);
         universitySystem.addStudent(student2);
         universitySystem.addStudent(student3);
@@ -126,7 +131,7 @@ public class Main {
         universitySystem.addStudent(student9);
         universitySystem.addStudent(student10);
 
-        universitySystem.addRegistrationRequest(
+        universitySystem.addRegistrationRequest(  // Beş kayıt talebini sisteme ekliyor.
             new RegistrationRequest(904, "CENG201", 3001L));
 
         universitySystem.addRegistrationRequest(
@@ -142,17 +147,17 @@ public class Main {
             new RegistrationRequest(418, "MATH101", 3005L));
 
 
-        universitySystem.addDropRecord(new DropRecord(101, "CENG201", 4001L));
+        universitySystem.addDropRecord(new DropRecord(101, "CENG201", 4001L));  // İki ders bırakma kaydını sisteme ekliyor.
 
         universitySystem.addDropRecord(new DropRecord(464, "SENG211", 4002L));
 
-        universitySystem.processRegistrationRequest();
+        universitySystem.processRegistrationRequest();  // İlk dört talebi işliyor ve beşinci talep kuyrukta kalıyor.
         universitySystem.processRegistrationRequest();
         universitySystem.processRegistrationRequest();
         universitySystem.processRegistrationRequest();
 
-        universitySystem.printSystemState();
-        universitySystem.Gpa_sort();
+        universitySystem.printSystemState();  // Son durumu yazdırıyor.
+        universitySystem.Gpa_sort();  // Öğrencileri GPA'ya göre sıralayıp yazdırıyor.
     }
 
 }
