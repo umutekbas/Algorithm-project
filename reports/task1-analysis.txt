@@ -1,7 +1,27 @@
-EKLEME: "addStudent" yeni öğrenciyi "head" konumuna koyuyor. Listeyi dolaşmadığı için. Yani O(1) oluyor. Bu yüzden liste ekleme sırasının tersiydi.
+--> EKLEME: "addStudent" yeni öğrenciyi "head" konumuna koyuyor. Yani yeni 
+düğüm "next" bağlantısı ve eski düğümde "head" bağlantısı oluyor demektir.
+Ardından yeni düğüm "head" oluyor. Bu yüzden de testte son eklenen öğrenci ilk,
+ve ilk eklenen öğrenci de son sırada görünür.
 
-SİLME: "removeStudent" aranan ID'yi bulana kadar düğümleri kontorl ediyor. İlk öğrenci hemen silinebilir konumda oluyor; en sondaki öğrenci içinse tüm listeyi dolaşabilir. En kötü durumda O(n) olur.
+--> SİLME: "removeStudent" aranan ID'yi bulana kadar düğümleri kontorl ediyor.
+ Örnek olarak testte "Brad" isimli öğrenci listenin başında değildi. Önceki 
+ düğümün "next" alanını Brad'den sonraki düğüme bağlıyarak onu lsiteden çıkardım. 
+ Eğer liste boşsa metod işlem yapmadan biriyor.Bu örnekden de anlaşıldığı gibi 
+ llk öğrenci hemen silinebilir konumda oluyor; en sondaki öğrenci içinse tüm 
+ listeyi dolaşabilir. Bu yüzden de en kötü durumda O(n) olur.
 
-ARAMA: "findStudent" baştan başlayıp ID'leri karşılaştırıyor. Son öğrenci aranırsa veya ID yoksa tüm listeye bakıyor. En kötü durumda O(n) olur.
+--> ARAMA: "findStudent" baştan başlayıp ID'leri karşılaştırıyor. Son öğrenci 
+aranırsa veya ID yoksa tüm listeye bakıyor. ID bulunmazsa eğer "null" dondürür.
+Ayrıca eğer "null" döndürülürse arama listesinin içeriğinde değişiklik olma.
+En kötü durumda O(n) olur.
 
-NEDEN LİNKED LİST? : Kayıtlar sık eklenip silinirse bağlantıları değiştirmek kullanışlı olur. Ancak belirli bir öğrenciyi ID'le bulmak için sırayla arama gerekir; bu da dejavantajlı olur. (Brand'ın silinmesi) 
+--> NEDEN LİNKED LİST? : Kayıtlar sık eklenip silinirse bağlantıları değiştirmek 
+kullanışlı olur. Ancak belirli bir öğrenciyi ID'le bulmak için sırayla arama 
+gerekir; bu da dejavantajlı olur. (Brad'ın silinmesi) 
+Mesela Brad’in ID’sinin 146 olduğunu biliyordum ama listede hangi sırada 
+olduğunu bulmak için yine de baştan başlayıp ID’leri kontrol etmem gerekti. 
+Brad’i bulduğumda ise Charlie’nin next bağlantısını Alex’e yönlendirmem
+yeterli oldu. Böylece diğer öğrenciler aynı sırada kaldı ve listeyi tekrar 
+yazdırdığımda Charlie’den hemen sonra Alex’i gördüm.
+
+ 

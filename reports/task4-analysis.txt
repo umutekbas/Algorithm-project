@@ -8,6 +8,7 @@ en son ders bırakma isteği yığının en üstünde olacaktı. Çıktıdan, 3 
 Öğrenciler listeye eklenirken listenin başına eklendikleri için eklenme sıraları, yazdırılma sıralarının tersidir. 
 Liste sıralandıktan sonra öğrencilerin yazdırılma sırası değişir, ancak bu durum isteklerin kuyruktaki sırasını etkilemez.
 
+
 --> GPA'ya göre sıralamak için hangi sıralamayı kullandım ve maliyeti nedir?
 
 GPA'ya göre sıralama yapmak için "kabarcık sıralamasını"(Bubble Sort) kullandım. "gpa_sort metodu", "StudentList" içindeki bağlı liste boyunca ilerler. 
